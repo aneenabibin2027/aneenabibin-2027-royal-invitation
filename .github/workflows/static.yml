@@ -1,48 +1,61 @@
 
-# Simple workflow for deploying static content to GitHub Pages
-name: Aneena Bibin Royal Invitation
+# ==================================================
+# Aneena & Bibin - Royal Invitation
+# GitHub Pages Deployment Workflow
+# ==================================================
+
+name: Deploy Royal Invitation to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches:
+      - main
 
   workflow_dispatch:
 
-# Permissions required for GitHub Pages deployment
+# GitHub Pages deployment permissions
 permissions:
   contents: read
   pages: write
   id-token: write
 
-# Prevent simultaneous deployments
+# Prevent outdated deployments from occupying the queue
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: royal-invitation-pages
+  cancel-in-progress: true
 
 jobs:
   deploy:
+    name: Build and Deploy Website
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
 
-    runs-on: ubuntu-latest
-
     steps:
-      # Checkout repository
-      - name: Checkout repository
+      # 1. Checkout repository
+      - name: Checkout Repository
         uses: actions/checkout@v4
 
-      # Configure GitHub Pages
-      - name: Setup GitHub Pages
+      # 2. Configure GitHub Pages
+      - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      # Upload static website files
-      - name: Upload website artifact
+      # 3. Upload website files
+      - name: Upload Website Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: .
 
-      # Deploy website
+      # 4. Deploy website to GitHub Pages
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      # 5. Deployment completed
+      - name: Deployment Summary
+        run: |
+          echo "Royal Invitation deployment completed."
+          echo "Website URL: ${{ steps.deployment.outputs.page_url }}"
