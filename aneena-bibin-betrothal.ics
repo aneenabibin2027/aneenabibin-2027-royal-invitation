@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aneena and Bibin//Betrothal Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aneena-bibin-betrothal-20270109@invitation
+DTSTAMP:20261230T000000Z
+DTSTART:20270109T053000Z
+SUMMARY:Aneena & Bibin - Betrothal Ceremony
+LOCATION:St. Antony's Forane Church\, Ollur\, Thrissur
+DESCRIPTION:Betrothal at 11 AM IST. Lunch follows at St. Joseph's Church Pa
+ rish Hall\, Avinissery.
+END:VEVENT
+END:VCALENDAR

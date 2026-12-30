@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aneena and Bibin//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aneena-bibin-wedding-20270117@invitation
+DTSTAMP:20261231T000000Z
+DTSTART:20270117T063500Z
+SUMMARY:Aneena & Bibin - Wedding Ceremony
+LOCATION:Holy Cross Shrine Church\, Mapranam\, Thrissur
+DESCRIPTION:Wedding at 12:05 PM IST. Lunch follows at St. Mary's Church
+  Parish Hall\, Karuvannur.
+END:VEVENT
+END:VCALENDAR
